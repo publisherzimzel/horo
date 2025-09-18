@@ -1,0 +1,3 @@
+# Ads.txt placeholder - replace with networks & IDs
+# Example:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
